@@ -1,0 +1,276 @@
+{
+  "brand_name": "MADE W LAUV",
+  "positioning": "Multimedia Visual & Brand Designer",
+  "philosophy": {
+    "aesthetic_references": ["Apple", "Pentagram", "Instrument", "Not Real", "COS", "Aesop"],
+    "keywords": ["Editorial", "Minimal", "Luxury", "Modern", "Gallery", "Museum", "Intentional", "Confident"],
+    "core_vibe": "Lots of whitespace, never cluttered, feels expensive."
+  },
+  "canvas_and_layout": {
+    "dimensions": {
+      "desktop_reference_px": "1920x1080",
+      "website_width_px": 1440,
+      "content_width_px": "1180-1240",
+      "max_text_width_px": "700-800"
+    },
+    "spacing": {
+      "section_padding_top_px": 160,
+      "section_padding_bottom_px": 160,
+      "section_padding_side_px": 120,
+      "layout_note": "Never cram sections together. Give everything room to breathe."
+    },
+    "grid": {
+      "type": "12-column",
+      "margins_px": 80,
+      "gutter_px": 32
+    }
+  },
+  "color_palette": {
+    "primary": "#16807F",
+    "secondary": "#3A6674",
+    "accent": "#FFC100",
+    "supporting": "#53753A",
+    "black": "#070707",
+    "white": "#FFFFFF",
+    "light_background": "#F8F8F8",
+    "gray_text": "#8A8A8A"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Glayther",
+      "hero_px": "96-120",
+      "section_titles_px": 56,
+      "subtitles_px": 28
+    },
+    "accent": {
+      "font_family": "Dream Avenue",
+      "allowed_phrases": ["Made w Lauv", "Be 'THAT' Brand.", "ICONICISM"],
+      "usage_restriction": "Never use for paragraphs."
+    },
+    "body": {
+      "font_family": "Open Sauce",
+      "base_size_px": 20,
+      "line_height": "160%",
+      "small_text_px": 16,
+      "captions_px": 14
+    },
+    "buttons": {
+      "size_px": 18,
+      "weight": "Medium",
+      "letter_spacing": "1%"
+    }
+  },
+  "navigation_bar": {
+    "height_px": 90,
+    "layout": "Logo Left, Navigation Right",
+    "links": ["About", "Services", "Work", "Iconicism", "Journal", "Contact"],
+    "behavior": "Transparent on Hero, turns solid White when scrolling"
+  },
+  "sections": [
+    {
+      "id": 1,
+      "name": "Hero",
+      "height": "100vh",
+      "background": "#FFFFFF",
+      "alignment": "Center vertically",
+      "headline": "Become 'THAT' Brand. Made w Lauv.",
+      "subheadline": "Multimedia Visual & Brand Designer helping creators, businesses, and personal brands become impossible to ignore through branding, visuals, illustration, motion, and creative direction.",
+      "spacing_px": 48,
+      "buttons": ["View Work", "Let's Talk"],
+      "media": "Huge hero image OR Animated reel"
+    },
+    {
+      "id": 2,
+      "name": "Recognition Strip",
+      "height_px": 220,
+      "style": "Editorial horizontal cards",
+      "metrics": [
+        "Projects Completed",
+        "Years Leading Projects",
+        "Creative Campaigns",
+        "Brands Supported",
+        "Creative Teams Led",
+        "Programs Managed",
+        "Million-view Content Contributed To"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Who Is Lauv?",
+      "layout": "Split Layout (50% / 50%)",
+      "left_column": "Portrait photography",
+      "right_column": {
+        "title": "People don't remember content. They remember brands.",
+        "body": "Introduce yourself.",
+        "sign_off": "Be 'THAT' Brand. Made w Lauv."
+      }
+    },
+    {
+      "id": 4,
+      "name": "Manifesto",
+      "layout": "Full Width",
+      "typography": "Huge typography, one sentence per line",
+      "copy": [
+        "I don't chase trends. I build identities.",
+        "I don't decorate brands. I define them.",
+        "I don't design for algorithms. I design for memory."
+      ],
+      "animation": "Fade in line by line"
+    },
+    {
+      "id": 5,
+      "name": "Services",
+      "layout": "4 columns cards, rounded 24px, generous whitespace",
+      "card_structure": "Simple icon -> Service -> One sentence description -> Click opens dedicated page",
+      "items": [
+        "Creative Strategy",
+        "Brand Identity",
+        "Graphic Design",
+        "Illustration",
+        "Video Editing",
+        "Creative Direction",
+        "Social Media Design",
+        "Project Management"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Featured Work",
+      "layout": "Masonry Grid with large images",
+      "interaction": {
+        "hover": "Dark overlay displaying Project, Industry, Role",
+        "click": "Navigates to Case Study"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Results & Impact",
+      "note": "Strategic addition reinforcing data-driven creative outcomes",
+      "outcomes": [
+        "Contributed to million-view TikTok content.",
+        "Led creative teams and managed programs over a two-year period.",
+        "Built brand identities for personal clients and growing businesses.",
+        "Directed creative projects from concept to final execution."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Case Study Structure",
+      "note": "Treat every project like a story.",
+      "flow": [
+        "Hero", "Challenge", "Research", "Moodboard", "Sketches", 
+        "Creative Direction", "Iterations", "Final", "Outcome", "Reflection"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Behind The Work",
+      "layout": "Pinterest style curation showing creative process to build trust",
+      "items": ["Moodboards", "Typography", "Rejected logos", "Sketches", "Wireframes", "Illustrations", "Animation tests"]
+    },
+    {
+      "id": 10,
+      "name": "Leadership",
+      "background": "#070707",
+      "text_color": "#FFFFFF",
+      "cards": [
+        {
+          "role": "Project Manager",
+          "context": "SPARK Trainees"
+        },
+        {
+          "role": "Head & Lead Creative Director",
+          "context": "Multimedia Agency"
+        },
+        {
+          "role": "Creative Leadership",
+          "context": "General"
+        }
+      ],
+      "card_requirements": ["Role", "Achievements", "Responsibilities", "Photos if possible"],
+      "intent": "Clients should immediately know: 'This person can lead.'"
+    },
+    {
+      "id": 11,
+      "name": "Skills",
+      "layout": "Three Columns",
+      "columns": ["Creative", "Leadership", "Software"],
+      "rule": "Don't rate yourself. Just list them. Looks cleaner."
+    },
+    {
+      "id": 12,
+      "name": "Testimonials",
+      "rule": "DO NOT use stars. Use screenshots, messages, voice, and real conversations. Far more believable."
+    },
+    {
+      "id": 13,
+      "name": "Creative Process",
+      "layout": "Horizontal Timeline with minimal icons",
+      "steps": ["01 Discover", "02 Research", "03 Strategy", "04 Concept", "05 Design", "06 Feedback", "07 Refine", "08 Launch", "09 Support"]
+    },
+    {
+      "id": 14,
+      "name": "ICONICISM™",
+      "type": "Dedicated entire page (Not a section)",
+      "title": "ICONICISM™: How To Become 'THAT' Brand",
+      "content": "Articles, Carousels, Posters, Insights covering Brand Psychology, Internet Culture, Branding, Graphic Design, and Visual Identity to position authority."
+    },
+    {
+      "id": 15,
+      "name": "Creative Journal",
+      "naming_alternatives": ["Observations", "The Lauv Files"],
+      "topics": ["Branding", "Design", "Typography", "Creative Direction", "Internet Culture", "Leadership", "Personal Thoughts"]
+    },
+    {
+      "id": 16,
+      "name": "Footer / Call To Action",
+      "cta": {
+        "headline": "Let's Build Something People Remember",
+        "subheadline": "The internet doesn't need another pretty brand. It remembers brands with identity.",
+        "sign_off": "Be 'THAT' Brand. Made w Lauv.",
+        "buttons": ["Book Discovery Call", "Email Me", "Portfolio PDF", "LinkedIn", "Instagram"]
+      },
+      "footer_style": "Very minimal",
+      "footer_elements": ["Logo", "Email", "LinkedIn", "Instagram", "Pinterest", "Behance"],
+      "copyright": "2026 Made w Lauv."
+    }
+  ],
+  "media_and_styling": {
+    "photography": {
+      "avoid": ["Corporate photos", "Smiling with laptop", "Handshake photos"],
+      "embrace": ["Editorial portraits", "Desk setups", "Sketches", "Notebooks", "Typography", "Workspace details", "Cameras", "Coffee", "Posters", "Creative process visuals"],
+      "vibe": "Magazine execution"
+    },
+    "images": {
+      "style": ["Warm whites", "Soft shadows", "Film grain", "Large image sizes"],
+      "icons": "Never use stock icons. Custom illustrations only."
+    },
+    "animation": {
+      "vibe": "Very subtle. Website should feel expensive.",
+      "types": ["Fade", "Slide", "Scale"],
+      "rule": "Nothing flashy."
+    }
+  },
+  "asset_export_specifications": {
+    "standard_images": {
+      "format": "WebP",
+      "quality": "85%"
+    },
+    "portfolio_showcase_images": {
+      "dimensions": "2500px long side",
+      "format": "PNG only"
+    },
+    "logos": {
+      "format": "SVG"
+    },
+    "icons": {
+      "format": "SVG"
+    },
+    "videos": {
+      "resolution": "1080p",
+      "codec": "H.264",
+      "max_file_size": "15 MB"
+    }
+  },
+  "brand_takeaway": "When someone leaves your portfolio, they shouldn't say: 'She designs graphics.' They should say: 'She can build, lead, and shape an entire brand.'"
+}
